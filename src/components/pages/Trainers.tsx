@@ -15,15 +15,15 @@ export const Trainers: React.FC = () => {
       id: 2,
       name: "Mahesh Yannawar",
       role: "Head of Data Science",
-      bio: "PhD in Computer Science. David brings 10 years of experience in AI and Machine Learning from Silicon Valley startups.",
+      bio: "With a background in machine learning and data analytics, Mahesh brings real-world experience to the classroom.",
       image: "src/styles/images/Mahesh.jpeg",
       skills: ["Python", "TensorFlow", "SQL"]
     },
     {
       id: 3,
       name: "Anand Deshpande",
-      role: "UX Design Mentor",
-      bio: "Award-winning product designer. Priya focuses on user-centric design principles and helping students build compelling portfolios.",
+      role: "Lead Training & Placement Mentor",
+      bio: "With a passion for student success, Anand is dedicated to providing personalized guidance and career support.",
       image: "src/styles/images/Anand.jpeg",
       skills: ["Figma", "User Research", "Prototyping"]
     }
